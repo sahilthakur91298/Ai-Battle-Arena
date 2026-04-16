@@ -9,11 +9,11 @@ export const geminiModel = new ChatGoogle({
 })
 
 export const mistralModel= new ChatMistralAI({
-    model : "mistral-medium-latest",
+    model : "open-mistral-7b",
     apiKey : config.MISTRAL_API_KEY
 })
 
 export const cohereModel= new ChatCohere({
-    model : "command-a-03-2025",
+    model : "command-xlarge-nightly",
     apiKey : config.COHERE_API_KEY
 })

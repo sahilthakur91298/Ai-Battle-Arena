@@ -28,7 +28,7 @@ const solutionNode : GraphNode<typeof state> = async(state)=>{
 const judgeNode : GraphNode<typeof state> = async(state)=>{
     const {problem,solution_1,solution_2} = state
 
-    const judgeModel = geminiModel.withStructuredOutput(z.object({
+    const judgeModel = mistralModel.withStructuredOutput(z.object({
         solution_1_score : z.number().min(0).max(10),
         solution_2_score : z.number().min(0).max(10),
         solution_1_reasoning : z.string(),

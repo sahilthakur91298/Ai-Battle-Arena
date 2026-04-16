@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f7f9fb;
+  --color-surface: #f7f9fb;
+  --color-surface-container-low: #f0f4f7;
+  --color-surface-container-highest: #ffffff;
+  
+  --color-primary: #565e74;
+  --color-primary-dim: #4a5268;
+  --color-primary-container: #dae2fd;
+  --color-on-primary: #f7f7ff;
+  
+  --color-on-surface: #2a3439;
+  --color-on-surface-variant: #566166;
+  
+  --color-tertiary: #00668b;
+  --color-tertiary-container: #2db7f2;
+  --color-on-tertiary-container: #003044;
+  
+  --color-outline-variant: #a9b4b9;
+  
+  --font-manrope: 'Manrope', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  font-family: var(--font-inter);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-manrope);
+}
+
+/* Base tailwind setup for text wrapping in markdown */
+.prose {
+  color: var(--color-on-surface);
+}
+
+.prose pre {
+  background-color: var(--color-surface-container-low);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+}
+
+.prose code {
+  color: var(--color-primary);
+  background-color: var(--color-surface-container-low);
+  padding: 0.125rem 0.25rem;
+  border-radius: 0.25rem;
+  font-size: 0.875em;
+}
+
+.prose pre code {
+  background-color: transparent;
+  padding: 0;
+  color: inherit;
+}
